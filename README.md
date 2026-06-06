@@ -22,6 +22,13 @@ A hands-on learning project covering LangChain fundamentals — from basic LLM c
 - Streaming agent responses
 - SQL database agent using `SQLDatabaseToolkit`
 
+### Chapter 4 — RAG (Retrieval-Augmented Generation)
+- Loading PDFs with `DirectoryLoader` and `PyPDFLoader`
+- Splitting documents with `RecursiveCharacterTextSplitter`
+- Creating embeddings with Voyage AI (`voyage-4-large`)
+- Storing and querying vectors with Chroma (persistent vector store)
+- Adding new documents to an existing vector store
+
 ## Tech Stack
 
 - [LangChain](https://github.com/langchain-ai/langchain)
